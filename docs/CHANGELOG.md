@@ -13,6 +13,6 @@
   - `C/C语言错题分析.md`
   - `docs/CHANGELOG.md`
 
-- **Git 提交** 待提交
+- **Git 提交** `4ae0e4d docs(c): 保存 C 语言错题分析与复习建议`
 
 ---
